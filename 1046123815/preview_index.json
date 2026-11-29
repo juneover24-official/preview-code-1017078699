@@ -1,7 +1,7 @@
 {
   "qq_number": "1017078699",
   "group_number": "1046123815",
-  "updated_at": "2026-11-29T14:45:18+00:00",
+  "updated_at": "2026-11-29T14:45:22+00:00",
   "skins": [
     {
       "name": "秋の橱窗里的小叽 彩底",
@@ -506,6 +506,12 @@
       "file": "雪的祈愿一.bds",
       "thumb": "雪的祈愿一.bds_py_26_light_thumb.png",
       "full": "雪的祈愿一.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "雪的祈愿",
+      "file": "雪的祈愿二.bds",
+      "thumb": "雪的祈愿二.bds_py_26_light_thumb.png",
+      "full": "雪的祈愿二.bds_py_26_light_thumb.png"
     }
   ]
 }
