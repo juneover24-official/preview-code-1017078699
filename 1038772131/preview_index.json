@@ -1,7 +1,7 @@
 {
   "qq_number": "1017078699",
   "group_number": "1038772131",
-  "updated_at": "2026-11-29T14:36:50+00:00",
+  "updated_at": "2026-12-06T09:26:02+00:00",
   "skins": [
     {
       "name": "秋の永001 彩底",
@@ -1769,6 +1769,12 @@
       "file": "永097.bds",
       "thumb": "永097.bds_py_26_light_thumb.png",
       "full": "永097.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "永099",
+      "file": "永099.bds",
+      "thumb": "永099.bds_py_26_light_thumb.png",
+      "full": "永099.bds_py_26_light_thumb.png"
     }
   ]
 }
